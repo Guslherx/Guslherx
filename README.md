@@ -58,7 +58,6 @@ segurança e código organizado.
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
@@ -71,7 +70,6 @@ segurança e código organizado.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
@@ -79,7 +77,7 @@ segurança e código organizado.
 
 - 🎯 Conquistar meu primeiro **estágio em desenvolvimento back-end**.
 - 🐘 Aprofundar em **PHP** e **Laravel**, com testes e boas práticas.
-- 🧮 Estudar **estruturas de dados e algoritmos**.
+- 🧮 Estudando **estruturas de dados e algoritmos**.
 - 🗃️ Modelagem de **bancos relacionais** e segurança em aplicações web.
 
 ---
