@@ -1,93 +1,58 @@
-<!-- Cabeçalho -->
+<!-- Faixa do topo -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&color=0:0d0118,50:3b0764,100:7c3aed&text=Guilherme%20Vieira&fontColor=e9d5ff&fontSize=46&fontAlignY=36&desc=Desenvolvedor%20Back-end%20PHP&descAlignY=58&descSize=18&animation=fadeIn" alt="Guilherme Vieira · Desenvolvedor Back-end PHP" />
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4DA3FF&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+eu+sou+o+Guilherme+%F0%9F%91%8B;Desenvolvedor+Back-end+PHP+%F0%9F%90%98;Em+busca+de+est%C3%A1gio+em+BH+%F0%9F%8E%AF" alt="Texto animado de apresentação" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&width=560&lines=PHP+%2B+MySQL+%E2%80%A2+Web+scraping+%E2%80%A2+Seguran%C3%A7a+web;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%E2%80%A2+FUMEC;Em+busca+do+primeiro+est%C3%A1gio+em+BH" alt="Texto animado" />
 
-<p>
-  💻 Ciência da Computação (FUMEC) • ⚙️ Back-end com PHP &amp; MySQL • 🐧 Usuário de Linux
-</p>
-
-<p>
-  <a href="https://portifolio-two-mu-60.vercel.app" target="_blank">
-    <img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-4DA3FF?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/guilherme-vieira-434709279/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:guilherme.lisboa.dev@gmail.com">
-    <img alt="E-mail" src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
+<a href="https://portifolio-two-mu-60.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/guilherme-vieira-434709279/"><img src="https://img.shields.io/badge/LinkedIn-5B21B6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:guilherme.lisboa.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-4C1D95?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
 </div>
 
----
+### ⟡ Sobre mim
 
-## 🧑‍💻 Sobre mim
+Sou estudante de **Ciência da Computação na FUMEC**, em Belo Horizonte, e gosto do que acontece por trás da tela: regras de negócio, banco de dados e segurança.
 
-```bash
-guilherme@ubuntu ~ $ whoami
-```
-```text
-Estudante de Ciência da Computação na FUMEC, em Belo Horizonte, focado em
-desenvolvimento back-end com PHP e MySQL.
+Durante a minha busca por estágio, transformei o problema em código: criei um robô que **vigia páginas de vagas e me avisa no Telegram**, e um sistema para **organizar as minhas candidaturas**.
 
-Gosto de construir ferramentas que resolvem problemas reais: criei um robô
-que monitora vagas de estágio e me avisa no Telegram, e um sistema para
-organizar as minhas candidaturas. Sempre com atenção a banco de dados,
-segurança e código organizado.
-```
-
----
-
-## 🚀 Projetos em Destaque
-
-| Projeto | Stack | Descrição |
-| :--- | :--- | :--- |
-| [**radar-vagas**](https://github.com/Guslherx/radar-vagas) | `PHP` `Web scraping` `SQLite` `Telegram Bot API` | Monitora páginas de vagas de empresas de BH (Gupy, Quickin e Greenhouse) e avisa no Telegram quando surge uma vaga nova. |
-| [**rastreador-candidaturas**](https://github.com/Guslherx/rastreador-candidaturas) | `PHP` `MySQL` `HTML` `CSS` | Acompanha candidaturas por etapa, com login, histórico de status e proteção contra SQL Injection, XSS, CSRF e IDOR. |
-| [**Iris Machine**](https://iris-machine-production-xvogyt.laravel.cloud/) | `Laravel` `MySQL` `Laravel Cloud` | Sistema de captação de leads feito em colaboração. Participei do back-end e coloquei em produção com deploy automático. |
-| [**portifolio**](https://github.com/Guslherx/portifolio) | `HTML` `CSS` `JavaScript` | Portfólio interativo em formato de salão de tronos, com elementos arrastáveis e música gerada no navegador. |
-
----
-
-## 🧰 Stack Tecnológica
-
-### 🧠 Back-end &amp; Bancos de Dados
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### 🌐 Front-end
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🛠️ Ferramentas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## 📌 Foco Atual
-
-- 🎯 Conquistar meu primeiro **estágio em desenvolvimento back-end**.
-- 🐘 Aprofundar em **PHP** e **Laravel**, com testes e boas práticas.
-- 🧮 Estudando **estruturas de dados e algoritmos**.
-- 🗃️ Modelagem de **bancos relacionais** e segurança em aplicações web.
-
----
-
-## ✉️ Vamos conversar?
-
-- 🌐 [Portfólio](https://portifolio-two-mu-60.vercel.app)
-- 💼 [LinkedIn](https://www.linkedin.com/in/guilherme-vieira-434709279/)
-- 📧 [guilherme.lisboa.dev@gmail.com](mailto:guilherme.lisboa.dev@gmail.com)
+### ⟡ Projetos
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Guslherx&style=for-the-badge&color=4DA3FF" alt="Visualizações do perfil" />
+
+<a href="https://github.com/Guslherx/radar-vagas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Guslherx&repo=radar-vagas&bg_color=0d0118&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7&border_color=3b0764" alt="radar-vagas" /></a>
+<a href="https://github.com/Guslherx/rastreador-candidaturas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Guslherx&repo=rastreador-candidaturas&bg_color=0d0118&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7&border_color=3b0764" alt="rastreador-candidaturas" /></a>
+
 </div>
+
+- 🔮 **[Iris Machine](https://iris-machine-production-xvogyt.laravel.cloud/)**: sistema de captação de leads em Laravel, feito em colaboração e publicado na Laravel Cloud
+- 🔮 **[Portfólio](https://portifolio-two-mu-60.vercel.app)**: salão de tronos interativo, feito com HTML, CSS e JavaScript
+
+### ⟡ Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,sqlite,c,java,python&theme=dark" alt="PHP, Laravel, MySQL, SQLite, C, Java, Python" />
+<br />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,linux&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, Linux" />
+
+</div>
+
+### ⟡ No GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Guslherx&show_icons=true&hide_border=false&bg_color=0d0118&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7&border_color=3b0764&locale=pt-br" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guslherx&layout=compact&bg_color=0d0118&title_color=c084fc&text_color=e9d5ff&border_color=3b0764&locale=pt-br" alt="Linguagens mais usadas" />
+
+</div>
+
+### ⟡ Agora
+
+- Buscando o primeiro **estágio em desenvolvimento back-end**
+- Aprofundando em **PHP** e **Laravel**
+- Estudando **estruturas de dados e algoritmos**
+
+<!-- Faixa do rodapé -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7c3aed,50:3b0764,100:0d0118" alt="" />
