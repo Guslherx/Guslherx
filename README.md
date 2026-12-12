@@ -44,7 +44,7 @@ segurança e código organizado.
 
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
-| [**radar-vagas**](https://github.com/Guslherx/radar-vagas) | `PHP` `Web scraping` `SQLite` `Telegram` | Monitora páginas de vagas de empresas de BH (Gupy, Quickin e Greenhouse) e avisa no Telegram quando surge uma vaga nova. |
+| [**radar-vagas**](https://github.com/Guslherx/radar-vagas) | `PHP` `Web scraping` `SQLite` `Telegram Bot API` | Monitora páginas de vagas de empresas de BH (Gupy, Quickin e Greenhouse) e avisa no Telegram quando surge uma vaga nova. |
 | [**rastreador-candidaturas**](https://github.com/Guslherx/rastreador-candidaturas) | `PHP` `MySQL` `HTML` `CSS` | Acompanha candidaturas por etapa, com login, histórico de status e proteção contra SQL Injection, XSS, CSRF e IDOR. |
 | [**Iris Machine**](https://iris-machine-production-xvogyt.laravel.cloud/) | `Laravel` `MySQL` `Laravel Cloud` | Sistema de captação de leads feito em colaboração. Participei do back-end e coloquei em produção com deploy automático. |
 | [**portifolio**](https://github.com/Guslherx/portifolio) | `HTML` `CSS` `JavaScript` | Portfólio interativo em formato de salão de tronos, com elementos arrastáveis e música gerada no navegador. |
